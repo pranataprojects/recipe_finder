@@ -1,0 +1,36 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# IDE
+.idea/
+.vscode/
+
+# Platform-specific build outputs
+android/.gradle/
+android/app/release/
+android/app/debug/
+android/app/profile/
+ios/Pods/
+ios/.symlinks/
+macos/Pods/
+macos/.symlinks/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Secrets / local config
+android/local.properties
+android/key.properties
+assets/.env
+.env
+.env.local
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# OS files
+.DS_Store
+Thumbs.db
